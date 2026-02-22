@@ -1,0 +1,5 @@
+{
+  "name": "CodePractice",
+  "description": "A LeetCode-like platform for students to practice coding problems with CSV result tracking.",
+  "requestFramePermissions": []
+}
